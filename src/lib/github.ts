@@ -1,4 +1,4 @@
-import { reposExcluidos, topicPortafolio, usuarioGithub } from '../data/perfil'
+import { reposExcluidos, topicPortafolio, usuarioGithub } from '../data'
 
 // Solo los campos que usa la página: así la copia que va dentro del HTML es pequeña.
 export type Repo = {

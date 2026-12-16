@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { renderToString } from 'react-dom/server'
 import App from './App'
-import type { Idioma } from './data/perfil'
+import type { Idioma } from './data'
 import type { Repo } from './lib/github'
 
 export { cargarRepos } from './lib/github'
