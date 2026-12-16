@@ -11,15 +11,15 @@ React · TypeScript · Vite. Sin dependencias de interfaz extra: los estilos son
 ## Desarrollo
 
 ```bash
-pnpm install
-pnpm dev
+npm install
+npm run dev
 ```
 
 ## Compilar
 
 ```bash
-pnpm build
-pnpm preview
+npm run build
+npm run preview
 ```
 
 ## Contenido
@@ -31,9 +31,11 @@ Todo el texto está en la carpeta `src/data/`, un archivo por sección con sus d
 Guía para mí o para cualquier IA que retome este perfil.
 
 - **Este repositorio es la base.** El texto del sitio está en `src/data/` (es y en). El texto para LinkedIn está en `perfil.md`.
-- **LinkedIn se copia desde `perfil.md`, nunca al revés.** Si algo cambia, se cambia primero aquí y luego se pega en LinkedIn.
+- **LinkedIn se copia desde `perfil.md`, nunca al revés.** Un cambio empieza en `src/data`, pasa a `perfil.md` y de ahí se pega en LinkedIn.
 - **Hoja de vida en PDF: Google Drive, Mi unidad.** Cada versión se guarda numerada, sin sobrescribir la anterior: `CV_EdgarAdrianGuzmanVargas_BackendNET_v1.pdf`, `_v2.pdf`, `_v3.pdf`. A partir de la v3, junto al PDF está su fuente HTML con el mismo número (`cv_backend_net_v3.html`), con la que se genera el PDF. Una versión nueva lleva el siguiente número en los dos archivos.
 
 ## Despliegue
 
-Vercel detecta Vite automáticamente: comando `pnpm build`, carpeta de salida `dist`.
+Vercel usa `vercel.json`: comando `npm run build`, carpeta de salida `build`. El build falla si `perfil.md` no coincide con `src/data` (`npm run validar`).
+
+Instrucciones para agentes de IA: `AGENTS.md`.

@@ -1,6 +1,6 @@
 # Perfil · Edgar Adrián Guzmán Vargas
 
-> Texto para LinkedIn. Se edita a mano: si cambias algo aquí, cámbialo también en src/data.
+> Texto para LinkedIn. Se edita a mano, pero src/data es la fuente: un cambio empieza allá y se trae aquí. `npm run validar` revisa que digan lo mismo, y el build falla si no.
 > La experiencia en RGC Activa va recortada para caber en el límite de 2000 caracteres de LinkedIn.
 
 ## Titular
