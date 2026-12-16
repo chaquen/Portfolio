@@ -1,6 +1,7 @@
 # Perfil · Edgar Adrián Guzmán Vargas
 
 > Texto para LinkedIn. Se edita a mano: si cambias algo aquí, cámbialo también en src/data.
+> La experiencia en RGC Activa va recortada para caber en el límite de 2000 caracteres de LinkedIn.
 
 ## Titular
 
@@ -16,15 +17,15 @@ Ingeniero de software con más de 10 años de trayectoria y Magíster en Ingenie
 
 2021 – Actual · Bogotá
 
-Ascendido por concurso interno desde Desarrollador .NET Semi-Senior (2021). Seguridad en CI/CD · Modernización · Nube e IaC · Liderazgo técnico · I+D en IA.
+Ascendido por concurso interno desde Desarrollador .NET Semi-Senior (2021).
 
-- Integración y mensajería: Participé en la migración del sistema de reportes de MSMQ a AWS SQS. Implementé desde cero tareas programadas con EventBridge y un flujo con Step Functions para una prueba de concepto de IA.
-- Seguridad aplicada (DevSecOps): Senté las bases de los pipelines CI/CD con SAST (SonarQube), SCA y DAST (OWASP ZAP) desde mi trabajo de maestría: evalué Jenkins y GitLab y diseñé un piloto en 4 proyectos core (.NET 8, .NET Core 3 y .NET Framework) que hoy el equipo extendió a todos los proyectos en Azure DevOps. Los despliegues pasaron de publicaciones manuales desde Visual Studio, que dejaban servidores sin actualizar, a unos 5 minutos en todos los servidores. Implementé login federado.
+- Integración y mensajería: Participé en la migración del sistema de reportes de MSMQ a AWS SQS. Implementé desde cero tareas programadas con EventBridge.
+- Seguridad aplicada (DevSecOps): Senté las bases de los pipelines CI/CD con SAST (SonarQube), SCA y DAST (OWASP ZAP) desde mi trabajo de maestría: evalué Jenkins y GitLab y diseñé un piloto en 4 proyectos core que hoy el equipo extendió a todos los proyectos en Azure DevOps. Los despliegues pasaron de publicaciones manuales desde Visual Studio a unos 5 minutos en todos los servidores. Implementé login federado.
 - Modernización de sistemas: Migré un módulo central del negocio de .NET Framework a .NET, con su lógica en una API nueva y funciones AWS Lambda, según la arquitectura definida. Participé en el primer paso para llevar la sesión de IIS a Redis, que permitió balancear carga y publicar sin cortar la sesión.
 - Nube y despliegue continuo: Desarrollo servicios en AWS y en algunos casos los diseño; implementé servicios en GCP para el plan de recuperación ante desastres (DRP). Impulso la adopción de Terraform, que el equipo no manejaba: defino las reglas y valido el código con el que hoy se crean servicios y funciones Lambda.
-- Liderazgo técnico: Coordino un equipo de 2 desarrolladores, reviso código (pull requests), gestiono despliegues y doy mentoría a perfiles Junior y Semi-Senior. Llevo las definiciones de arquitectura a planes de implementación: acoto el alcance y defino reglas técnicas para las migraciones y tareas del equipo.
+- Liderazgo técnico: Coordino un equipo de 2 desarrolladores, reviso código, gestiono despliegues y doy mentoría a perfiles Junior y Semi-Senior. Llevo las definiciones de arquitectura a planes de implementación: acoto el alcance y defino reglas técnicas para las migraciones y tareas del equipo.
 - Lógica de negocio para otro país: Adapté la aplicación base y su lógica de negocio para operar en otro país, en un equipo de 3 (2 desarrolladores .NET y 1 DBA).
-- I+D en IA: Implementé una prueba de concepto de resúmenes con agentes de IA (AWS Step Functions y Python) según la arquitectura definida: separé los agentes e integré APIs externas. Como el flujo no guardaba estado y CloudWatch solo daba logs, decidí persistir en DynamoDB para auditoría y trazabilidad.
+- I+D en IA: Implementé una prueba de concepto de resúmenes con agentes de IA (AWS Step Functions y Python) según la arquitectura definida: separé los agentes e integré APIs externas. Decidí persistir en DynamoDB para auditoría y trazabilidad.
 
 ### Desarrollador de software · Big Pass
 
