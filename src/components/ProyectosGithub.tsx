@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { enlaces, type Contenido } from '../data/perfil'
+import { enlaces, type Contenido } from '../data'
 import { cargarRepos, type Repo } from '../lib/github'
 
 type Estado =

@@ -1,5 +1,5 @@
 // Metadatos para buscadores y agentes de IA: <head>, JSON-LD, llms.txt, sitemap y robots.
-import { contenido, enlaces, nombre, rutas, sitioUrl, type Idioma } from './data/perfil'
+import { contenido, enlaces, nombre, rutas, sitioUrl, type Idioma } from './data'
 import type { Repo } from './lib/github'
 
 const url = (idioma: Idioma) => `${sitioUrl}${rutas[idioma]}`

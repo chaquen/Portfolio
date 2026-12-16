@@ -2,7 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
-import type { Idioma } from './data/perfil'
+import type { Idioma } from './data'
 import type { Repo } from './lib/github'
 
 // El HTML llega prerenderizado (ver scripts/prerender.mjs). Aquí React lo hidrata

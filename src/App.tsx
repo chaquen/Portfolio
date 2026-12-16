@@ -1,7 +1,7 @@
 import { useState, type CSSProperties } from 'react'
 import PlanoFondo from './components/PlanoFondo'
 import ProyectosGithub from './components/ProyectosGithub'
-import { anioInicio, contenido, enlaces, nombre, rutas, type Idioma } from './data/perfil'
+import { anioInicio, contenido, enlaces, nombre, rutas, type Idioma } from './data'
 import type { Repo } from './lib/github'
 
 type Props = { idioma: Idioma; reposIniciales: Repo[] | null; anioActual: number }
