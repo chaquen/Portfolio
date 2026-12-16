@@ -6,6 +6,8 @@ import type { Repo } from './lib/github'
 
 export { cargarRepos } from './lib/github'
 export { cabeza, llmsTxt, robotsTxt, sitemapXml } from './seo'
+// Lo usa scripts/validar-perfil.mjs para comparar perfil.md con los datos.
+export { empleos, formacion, habilidades, presentacion } from './data'
 
 // Lo usa scripts/prerender.mjs para escribir el HTML de / y /en/.
 export function render(idioma: Idioma, repos: Repo[] | null, anio: number): string {

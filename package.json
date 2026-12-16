@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir build-ssr && node scripts/prerender.mjs",
+    "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir build-ssr && node scripts/validar-perfil.mjs && node scripts/prerender.mjs",
+    "validar": "vite build --ssr src/entry-server.tsx --outDir build-ssr && node scripts/validar-perfil.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },
