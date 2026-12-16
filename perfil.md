@@ -23,7 +23,7 @@ Ascendido por concurso interno desde Desarrollador .NET Semi-Senior (2021). Segu
 - Modernización de sistemas: Migré un módulo central del negocio de .NET Framework a .NET, con su lógica en una API nueva y funciones AWS Lambda, según la arquitectura definida. Participé en el primer paso para llevar la sesión de IIS a Redis, que permitió balancear carga y publicar sin cortar la sesión.
 - Nube y despliegue continuo: Desarrollo servicios en AWS y en algunos casos los diseño; implementé servicios en GCP para el plan de recuperación ante desastres (DRP). Impulso la adopción de Terraform, que el equipo no manejaba: defino las reglas y valido el código con el que hoy se crean servicios y funciones Lambda.
 - Liderazgo técnico: Coordino un equipo de 2 desarrolladores, reviso código (pull requests), gestiono despliegues y doy mentoría a perfiles Junior y Semi-Senior. Llevo las definiciones de arquitectura a planes de implementación: acoto el alcance y defino reglas técnicas para las migraciones y tareas del equipo.
-- Adaptación a otro país: Adapté la aplicación base y su lógica de negocio para operar en otro país, en un equipo de 3 (2 desarrolladores .NET y 1 DBA).
+- Lógica de negocio para otro país: Adapté la aplicación base y su lógica de negocio para operar en otro país, en un equipo de 3 (2 desarrolladores .NET y 1 DBA).
 - I+D en IA: Implementé una prueba de concepto de resúmenes con agentes de IA (AWS Step Functions y Python) según la arquitectura definida: separé los agentes e integré APIs externas. Como el flujo no guardaba estado y CloudWatch solo daba logs, decidí persistir en DynamoDB para auditoría y trazabilidad.
 
 ### Desarrollador de software · Big Pass
