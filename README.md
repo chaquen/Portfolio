@@ -24,13 +24,13 @@ pnpm preview
 
 ## Contenido
 
-Todo el texto está en `src/data/perfil.ts`, separado por idioma (`es` y `en`). Para actualizar el sitio basta con editar ese archivo.
+Todo el texto está en la carpeta `src/data/`, un archivo por sección con sus dos idiomas (`es` y `en`). El mapa de archivos está en `src/data/README.md`.
 
 ## Dónde vive cada cosa
 
 Guía para mí o para cualquier IA que retome este perfil.
 
-- **Este repositorio es la base.** El texto del sitio está en `src/data/perfil.ts` (es y en). El texto para LinkedIn está en `perfil.md`.
+- **Este repositorio es la base.** El texto del sitio está en `src/data/` (es y en). El texto para LinkedIn está en `perfil.md`.
 - **LinkedIn se copia desde `perfil.md`, nunca al revés.** Si algo cambia, se cambia primero aquí y luego se pega en LinkedIn.
 - **Hoja de vida en PDF: Google Drive, Mi unidad.** Cada versión se guarda numerada, sin sobrescribir la anterior: `CV_EdgarAdrianGuzmanVargas_BackendNET_v1.pdf`, `_v2.pdf`, `_v3.pdf`. A partir de la v3, junto al PDF está su fuente HTML con el mismo número (`cv_backend_net_v3.html`), con la que se genera el PDF. Una versión nueva lleva el siguiente número en los dos archivos.
 
