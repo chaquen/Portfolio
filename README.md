@@ -44,7 +44,7 @@ El teléfono, el correo y la ciudad no están en el repositorio. En tu computado
 teléfono|correo|ciudad
 ```
 
-Al unir a `master` un cambio que toque la hoja de vida, `.github/workflows/cv.yml` genera la versión siguiente. Usa dos secretos (*Settings → Secrets and variables → Actions*): `CV_CONTACTO`, con esa misma línea, y `CV_CLAVE`, la clave que abre el PDF. Se descarga desde la pestaña *Actions*. El sitio no lo publica.
+Al unir a `master` un cambio que toque la hoja de vida, `.github/workflows/cv.yml` genera la versión siguiente y comprueba que quepa en una página. Usa el secreto `CV_CONTACTO` (*Settings → Secrets and variables → Actions*), con esa misma línea. Todavía no entrega el archivo: falta definir un destino privado. El sitio no lo publica.
 
 ## Despliegue
 

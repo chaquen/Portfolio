@@ -1,7 +1,7 @@
 name: Hoja de vida
 
 # Genera el PDF de la hoja de vida cuando cambia el perfil en master.
-# El repositorio es público: el PDF se sube cifrado (ver docs/adr/0003).
+# El repositorio es público: el PDF lleva datos de contacto y no se sube a Actions (ver docs/adr/0003).
 on:
   push:
     branches: [master]
@@ -22,12 +22,11 @@ jobs:
     timeout-minutes: 10
     env:
       CV_CONTACTO: ${{ secrets.CV_CONTACTO }}
-      CV_CLAVE: ${{ secrets.CV_CLAVE }}
     steps:
-      - name: Revisar los secretos
+      - name: Revisar el secreto
         run: |
-          if [ -z "$CV_CONTACTO" ] || [ -z "$CV_CLAVE" ]; then
-            echo "::error::Faltan los secretos CV_CONTACTO y CV_CLAVE. Ver README, 'Hoja de vida en PDF'."
+          if [ -z "$CV_CONTACTO" ]; then
+            echo "::error::Falta el secreto CV_CONTACTO. Ver README, 'Hoja de vida en PDF'."
             exit 1
           fi
 
@@ -45,18 +44,3 @@ jobs:
         run: |
           echo "CV_VERSION=$((GITHUB_RUN_NUMBER + 3))" >> "$GITHUB_ENV"
           CV_VERSION=$((GITHUB_RUN_NUMBER + 3)) npm run cv
-
-      - name: Cifrar el PDF
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq qpdf
-          mkdir cifrado
-          for pdf in cv/*.pdf; do
-            printf '%s\n' --encrypt "$CV_CLAVE" "$CV_CLAVE" 256 -- "$pdf" "cifrado/$(basename "$pdf")" | qpdf @-
-          done
-
-      - uses: actions/upload-artifact@v7
-        with:
-          name: hoja-de-vida-v${{ env.CV_VERSION }}
-          path: cifrado/*.pdf
-          if-no-files-found: error
-          retention-days: 90
