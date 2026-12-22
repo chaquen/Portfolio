@@ -153,6 +153,7 @@ main { position: relative; }
   font-weight: 800;
 }
 .hero__rol { font-family: var(--titulos); font-size: clamp(1.05rem, 1.6vw, 1.375rem); font-weight: 700; }
+.hero__ubicacion { font-size: 14px; color: var(--texto-2); }
 .hero__lema { font-size: 16px; line-height: 1.7; color: var(--texto-2); max-width: 640px; }
 
 .datos {

@@ -91,6 +91,7 @@ export default function App({ idioma, reposIniciales, anioActual }: Props) {
             <p className="ceja">{t.ceja}</p>
             <h1>{nombre}</h1>
             <p className="hero__rol">{t.rol}</p>
+            <p className="hero__ubicacion">{t.ubicacion}</p>
             <p className="hero__lema">{t.lema}</p>
             <div className="acciones">
               <a className="boton boton--principal" href={enlaces.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
