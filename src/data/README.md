@@ -11,6 +11,7 @@ Todo lo que dice el portafolio sale de esta carpeta. Cada archivo guarda una sec
 | `secciones/experiencia/` | Un archivo por empleo; `index.ts` define el orden |
 | `secciones/habilidades.ts` | Capas de habilidades y "también" |
 | `secciones/formacion.ts` | Educación, cursos, certificaciones e idiomas |
+| `secciones/cv.ts` | Titular, perfil y habilidades de la hoja de vida en PDF |
 | `secciones/proyectos.ts` | Textos de la sección de proyectos (los repos vienen de GitHub) |
 | `secciones/contacto.ts` | Llamado a contacto |
 | `secciones/interfaz.ts` | Menú, accesibilidad, cajetín y pie de página |

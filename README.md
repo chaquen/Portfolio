@@ -32,7 +32,19 @@ Guía para mí o para cualquier IA que retome este perfil.
 
 - **Este repositorio es la base.** El texto del sitio está en `src/data/` (es y en). El texto para LinkedIn está en `perfil.md`.
 - **LinkedIn se copia desde `perfil.md`, nunca al revés.** Un cambio empieza en `src/data`, pasa a `perfil.md` y de ahí se pega en LinkedIn.
-- **Hoja de vida en PDF: Google Drive, Mi unidad.** Cada versión se guarda numerada, sin sobrescribir la anterior: `CV_EdgarAdrianGuzmanVargas_BackendNET_v1.pdf`, `_v2.pdf`, `_v3.pdf`. A partir de la v3, junto al PDF está su fuente HTML con el mismo número (`cv_backend_net_v3.html`), con la que se genera el PDF. Una versión nueva lleva el siguiente número en los dos archivos.
+- **La hoja de vida en PDF se genera desde `src/data`** (ver "Hoja de vida en PDF"). Las versiones se archivan en Google Drive, Mi unidad. Cada versión se guarda numerada, sin sobrescribir la anterior: `CV_EdgarAdrianGuzmanVargas_BackendNET_v1.pdf`, `_v2.pdf`, `_v3.pdf`. La v3 tiene además su fuente HTML (`cv_backend_net_v3.html`); desde la v4 la fuente es este repositorio.
+
+## Hoja de vida en PDF
+
+`npm run cv` crea el PDF en la carpeta `cv/`. Necesita Google Chrome. Falla si el texto no cabe en una página.
+
+El teléfono, el correo y la ciudad no están en el repositorio. En tu computador van en un archivo `cv.local` (git lo ignora), en una línea:
+
+```
+teléfono|correo|ciudad
+```
+
+Al unir a `master` un cambio que toque la hoja de vida, `.github/workflows/cv.yml` genera la versión siguiente. Usa dos secretos (*Settings → Secrets and variables → Actions*): `CV_CONTACTO`, con esa misma línea, y `CV_CLAVE`, la clave que abre el PDF. Se descarga desde la pestaña *Actions*. El sitio no lo publica.
 
 ## Despliegue
 

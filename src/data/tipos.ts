@@ -43,6 +43,7 @@ export type SeccionExperiencia = { titulo: string; escala: string; actual: strin
 export type Habilidades = { titulo: string; nota: string; capa: string; tambien: string; capas: Capa[]; otras: string[] }
 export type Proyectos = { titulo: string; nota: string; intro: string; verCodigo: string; verSitio: string; cargando: string; error: string; verTodos: string; actualizado: string; meses: string[] }
 export type Formacion = { titulo: string; educacionTitulo: string; educacion: Hito[]; certificacionesTitulo: string; certificaciones: Hito[]; idiomasTitulo: string; idiomas: string }
+export type Cv = { titular: string[]; perfil: string; habilidades: string[] }
 export type Contacto = { titulo: string; texto: string; boton: string }
 
 // Todo el contenido de una página, ya armado.

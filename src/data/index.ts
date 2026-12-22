@@ -2,6 +2,7 @@
 // Cada sección vive en su propio archivo dentro de secciones/; aquí solo se juntan.
 // Desde cualquier parte del código: import { contenido, presentacion, empleos } from './data'
 import { contacto } from './secciones/contacto'
+import { cv } from './secciones/cv'
 import { enfoque } from './secciones/enfoque'
 import { empleos, experiencia } from './secciones/experiencia'
 import { formacion } from './secciones/formacion'
@@ -14,7 +15,7 @@ import type { Contenido } from './tipos'
 
 export * from './sitio'
 export type * from './tipos'
-export { contacto, empleos, enfoque, experiencia, formacion, habilidades, interfaz, presentacion, proyectos }
+export { contacto, cv, empleos, enfoque, experiencia, formacion, habilidades, interfaz, presentacion, proyectos }
 
 const armar = (idioma: Idioma): Contenido => ({
   ...interfaz[idioma],

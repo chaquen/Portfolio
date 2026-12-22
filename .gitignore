@@ -26,5 +26,9 @@ dist-ssr
 # Salida de Vite
 build
 
+# Hoja de vida generada y sus datos de contacto
+/cv/
+cv.local
+
 # Salida temporal del prerender
 build-ssr
