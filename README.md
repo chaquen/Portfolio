@@ -44,7 +44,10 @@ El teléfono, el correo y la ciudad no están en el repositorio. En tu computado
 teléfono|correo|ciudad
 ```
 
-Al unir a `master` un cambio que toque la hoja de vida, `.github/workflows/cv.yml` genera la versión siguiente y comprueba que quepa en una página. Usa el secreto `CV_CONTACTO` (*Settings → Secrets and variables → Actions*), con esa misma línea. Todavía no entrega el archivo: falta definir un destino privado. El sitio no lo publica.
+Al unir a `master` un cambio que toque la hoja de vida, `.github/workflows/cv.yml` genera la versión siguiente, comprueba que quepa en una página y la envía como adjunto al correo del contacto. El sitio no la publica. Usa dos secretos (*Settings → Secrets and variables → Actions*):
+
+- `CV_CONTACTO`: esa misma línea.
+- `GMAIL_CLAVE_APP`: una contraseña de aplicación de Gmail (<https://myaccount.google.com/apppasswords>; pide tener la verificación en dos pasos).
 
 ## Despliegue
 

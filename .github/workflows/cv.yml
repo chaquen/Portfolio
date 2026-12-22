@@ -1,7 +1,7 @@
 name: Hoja de vida
 
 # Genera el PDF de la hoja de vida cuando cambia el perfil en master.
-# El repositorio es público: el PDF lleva datos de contacto y no se sube a Actions (ver docs/adr/0003).
+# El repositorio es público: el PDF lleva datos de contacto y no se sube a Actions; se envía por correo (ver docs/adr/0003).
 on:
   push:
     branches: [master]
@@ -11,6 +11,7 @@ on:
       - src/data/secciones/experiencia/**
       - src/data/sitio.ts
       - scripts/generar-cv.mjs
+      - scripts/enviar-cv.py
   workflow_dispatch:
 
 permissions:
@@ -20,13 +21,14 @@ jobs:
   cv:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    env:
-      CV_CONTACTO: ${{ secrets.CV_CONTACTO }}
     steps:
-      - name: Revisar el secreto
+      - name: Revisar los secretos
+        env:
+          CV_CONTACTO: ${{ secrets.CV_CONTACTO }}
+          GMAIL_CLAVE_APP: ${{ secrets.GMAIL_CLAVE_APP }}
         run: |
-          if [ -z "$CV_CONTACTO" ]; then
-            echo "::error::Falta el secreto CV_CONTACTO. Ver README, 'Hoja de vida en PDF'."
+          if [ -z "$CV_CONTACTO" ] || [ -z "$GMAIL_CLAVE_APP" ]; then
+            echo "::error::Faltan los secretos CV_CONTACTO y GMAIL_CLAVE_APP. Ver README, 'Hoja de vida en PDF'."
             exit 1
           fi
 
@@ -41,6 +43,12 @@ jobs:
 
       # La v3 fue la última hecha a mano: la primera ejecución genera la v4.
       - name: Generar el PDF
-        run: |
-          echo "CV_VERSION=$((GITHUB_RUN_NUMBER + 3))" >> "$GITHUB_ENV"
-          CV_VERSION=$((GITHUB_RUN_NUMBER + 3)) npm run cv
+        env:
+          CV_CONTACTO: ${{ secrets.CV_CONTACTO }}
+        run: CV_VERSION=$((GITHUB_RUN_NUMBER + 3)) npm run cv
+
+      - name: Enviar el PDF por correo
+        env:
+          CV_CONTACTO: ${{ secrets.CV_CONTACTO }}
+          GMAIL_CLAVE_APP: ${{ secrets.GMAIL_CLAVE_APP }}
+        run: python3 scripts/enviar-cv.py
