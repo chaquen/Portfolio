@@ -53,6 +53,7 @@ const html = `<!doctype html>
 <style>
 ${fuentes}
 @page { size: A4; margin: 0; }
+/* Espaciado corto entre letras: con más de 1px, los lectores de PDF (ATS) separan las letras de los títulos. */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: Inter, sans-serif; color: #3a3a3a; font-size: 7.7pt; line-height: 1.32; width: 210mm; -webkit-print-color-adjust: exact; }
 .page { display: flex; min-height: 296.9mm; }
@@ -61,11 +62,11 @@ body { font-family: Inter, sans-serif; color: #3a3a3a; font-size: 7.7pt; line-he
 .head-l { background: #f4f4f4; margin: 0 -9mm 0 -12mm; padding: 9mm 9mm 0 12mm; height: 40mm; }
 .head-r { height: 40mm; padding-top: 11mm; }
 h1 { font-weight: 300; font-size: 22pt; letter-spacing: 2.5px; line-height: 1.15; color: #444; }
-.role { margin-top: 4mm; font-size: 8.3pt; letter-spacing: 3px; color: #555; line-height: 1.6; }
+.role { margin-top: 4mm; font-size: 8.8pt; letter-spacing: 1px; color: #555; line-height: 1.6; }
 .contact div { margin-bottom: 2.4mm; font-size: 8.2pt; }
 .contact a { color: #3a3a3a; text-decoration: none; }
-h2 { font-weight: 700; font-size: 10pt; letter-spacing: 4px; color: #333; margin: 4.4mm 0 2.2mm; padding-bottom: 1.4mm; border-bottom: 1px solid #d5d5d5; }
-.right h2 { font-size: 9pt; letter-spacing: 3px; }
+h2 { font-weight: 700; font-size: 10.5pt; letter-spacing: 1px; color: #333; margin: 4.4mm 0 2.2mm; padding-bottom: 1.4mm; border-bottom: 1px solid #d5d5d5; }
+.right h2 { font-size: 9.5pt; }
 .profile { text-align: justify; }
 .job { margin-bottom: 2.2mm; }
 .date { font-weight: 700; font-size: 8.2pt; }
